@@ -1,0 +1,141 @@
+
+.projects {
+    padding: 100px 10%;
+    background-color: transparent;
+}
+
+.projects-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.projects-heading p {
+    color: #638CFF;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.projects-heading h2 {
+    color: #F5F6FA;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.projects-heading span {
+    color: #AAB1BE;
+    font-size: 15px;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background-color: #222630;
+    border: 1px solid #343945;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: #638CFF;
+}
+
+.project-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background-color: #292F3C;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info h3 {
+    color: #F5F6FA;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.project-info p {
+    color: #AAB1BE;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.project-tech span {
+    background-color: #2D3340;
+    color: #638CFF;
+    border: 1px solid #3A4150;
+    padding: 7px 11px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.project-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.project-buttons a {
+    flex: 1;
+    text-align: center;
+    padding: 11px 10px;
+    border-radius: 6px;
+    background-color: #638CFF;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.project-buttons a:hover {
+    background-color: #4775ED;
+}
+
+@media (max-width: 1000px) {
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .projects {
+        padding: 70px 6%;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-heading h2 {
+        font-size: 30px;
+    }
+}

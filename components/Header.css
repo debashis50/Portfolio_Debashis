@@ -1,0 +1,51 @@
+
+.header {
+    width: 100%;
+    padding: 20px 6%;
+    background-color: #222630;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #343945;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #F5F6FA;
+}
+
+.logo span {
+    color: #638CFF;
+}
+
+.header nav {
+    display: flex;
+    gap: 22px;
+}
+
+.header nav a {
+    color: #AAB1BE;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.header nav a:hover {
+    color: #638CFF;
+}
+
+.resume-btn {
+    background-color: #638CFF;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.resume-btn:hover {
+    background-color: #4775ED;
+}

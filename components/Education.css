@@ -1,0 +1,125 @@
+.education-section {
+  padding: 80px 10%;
+  background-color: transparent;
+  color: #F5F6FA;
+}
+
+.education-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.education-title {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.education-subtitle {
+  color: #AAB1BE;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.education-card {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  background-color: #222630;
+  border: 1px solid #343B4A;
+  border-left: 4px solid #638CFF;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.education-card:hover {
+  transform: translateY(-5px);
+  border-color: #638CFF;
+}
+
+.education-year {
+  min-width: 80px;
+  color: #35C9A5;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.education-details h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.education-details h4 {
+  color: #638CFF;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.education-description {
+  color: #AAB1BE;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.education-cgpa {
+  color: #AAB1BE;
+  font-size: 15px;
+}
+
+.education-cgpa span {
+  color: #35C9A5;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .education-section {
+    padding: 60px 6%;
+  }
+
+  .education-card {
+    flex-direction: column;
+    gap: 15px;
+    padding: 22px;
+  }
+
+  .education-title {
+    font-size: 30px;
+  }
+}
+
+.university-name-link {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.university-name-link:hover {
+    color: #638CFF;
+}
+
+.education-logo {
+    width: 180px;
+    height: 180px;
+    min-width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.education-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* Spacing between Education Cards */
+.education-card + .education-card {
+    margin-top: 20px;
+}
+.education-card {
+    border-radius: 15px;
+}

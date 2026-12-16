@@ -1,0 +1,245 @@
+
+.home {
+    min-height: 90vh;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    background-color: #17191F;
+
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-greeting {
+    color: #638CFF;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.home-content h1 {
+    color: #F5F6FA;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.home-content h2 {
+    color: #638CFF;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.home-description {
+    color: #AAB1BE;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/* Social and Contact Buttons */
+
+.home-social-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 22px;
+    border-radius: 9px;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+.social-icon {
+    width: 21px;
+    height: 21px;
+    display: inline-block;
+    fill: currentColor;
+    flex-shrink: 0;
+}
+
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 22px;
+    border-radius: 9px;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.github-btn {
+    background-color: #374151;
+}
+
+.linkedin-btn {
+    background-color: #347FEA;
+}
+
+.social-btn:hover {
+    transform: translateY(-5px);
+    filter: brightness(1.15);
+}
+
+
+.github-btn {
+    background-color: #374151;
+}
+
+.linkedin-btn {
+    background-color: #347FEA;
+}
+
+.personal-email-btn {
+    background-color: #A347EB;
+}
+
+.official-email-btn {
+    background-color: #6259E8;
+}
+
+.download-btn {
+    background-color: #20BF65;
+}
+
+.social-btn:hover {
+    transform: translateY(-5px);
+    filter: brightness(1.15);
+}
+
+
+/* Profile Image */
+
+.home-image {
+    width: 350px;
+    height: 430px;
+    flex-shrink: 0;
+    border: 3px solid #638CFF;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+
+.home-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* Animated Particle Background */
+
+.home::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle, #638CFF 1.5px, transparent 2px),
+        radial-gradient(circle, #35C9A5 1px, transparent 2px),
+        radial-gradient(circle, #638CFF 1px, transparent 2px);
+
+    background-size:
+        180px 180px,
+        250px 250px,
+        320px 320px;
+
+    background-position:
+        0 0,
+        80px 100px,
+        150px 40px;
+
+    opacity: 0.45;
+
+    animation: movingParticles 20s linear infinite;
+}
+
+@keyframes movingParticles {
+    from {
+        background-position:
+            0 0,
+            80px 100px,
+            150px 40px;
+    }
+
+    to {
+        background-position:
+            180px 360px,
+            330px 500px,
+            470px 360px;
+    }
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 6%;
+    }
+
+    .home-image {
+        width: 250px;
+        height: 300px;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .home-content h2 {
+        font-size: 20px;
+    }
+
+    .home-social-buttons {
+        justify-content: center;
+    }
+
+    .social-btn {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home::before {
+        animation: none;
+    }
+
+    .social-btn {
+        transition: none;
+    }
+}

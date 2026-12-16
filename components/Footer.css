@@ -1,0 +1,187 @@
+
+.footer {
+  background-color: #1E2938;
+  color: #F5F6FA;
+  padding: 25px 5% 25px;
+  border-top: 1px solid #343B4A;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1.3fr 1.3fr 1.3fr;
+  gap: 50px;
+  padding-bottom: 35px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-about h2 {
+  color: #638CFF;
+  font-size: 27px;
+  margin-bottom: 5px;
+}
+
+.footer-column h3 {
+  font-size: 19px;
+  color: #F5F6FA;
+  margin-bottom: 8px;
+}
+
+.footer-about p,
+.footer-column a {
+  color: #AAB1BE;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.footer-about p {
+  max-width: 360px;
+}
+
+.footer-column a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-column a:hover {
+  color: #638CFF;
+  transform: translateX(4px);
+}
+
+/* Social Media Icons */
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 0 30px;
+}
+
+.footer-social a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #303C4C;
+  color: #D1D8E2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.footer-social svg {
+  width: 23px;
+  height: 23px;
+}
+
+.footer-social a:hover {
+  background-color: #638CFF;
+  color: white;
+  transform: translateY(-5px);
+}
+
+/* Copyright */
+
+.footer-bottom {
+  border-top: 1px solid #394453;
+  padding-top: 25px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #AAB1BE;
+  font-size: 15px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 550px) {
+  .footer {
+    padding: 40px 7% 20px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-about p {
+    max-width: 100%;
+  }
+
+  .footer-social {
+    gap: 14px;
+  }
+
+  .footer-social a {
+    width: 45px;
+    height: 45px;
+  }
+
+  .footer-bottom p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #AAB1BE;
+  text-decoration: none;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 5px;
+  transition: 0.3s;
+}
+
+.footer-contact-item:hover {
+  color: #638CFF;
+}
+
+.gmail-icon,
+.whatsapp-icon,
+.location-icon {
+  width: 25px;
+  min-width: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gmail-icon {
+  color: #EA4335;
+  font-size: 20px;
+}
+
+.whatsapp-icon {
+  color: #25D366;
+}
+
+.whatsapp-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.location-icon {
+  font-size: 19px;
+}
+

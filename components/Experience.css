@@ -1,0 +1,120 @@
+
+.experience {
+    padding: 30px 10%;
+    background-color: transparent;
+}
+
+.experience-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.experience-heading p {
+    color: #638CFF;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.experience-heading h2 {
+    color: #F5F6FA;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.experience-heading span {
+    color: #AAB1BE;
+    font-size: 15px;
+}
+
+.experience-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.experience-card {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 30px;
+    padding: 35px;
+    margin-bottom: 25px;
+    background-color: #222630;
+    border: 1px solid #343945;
+    border-left: 4px solid #638CFF;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.experience-card:hover {
+    border-color: #638CFF;
+    transform: translateY(-4px);
+}
+
+.experience-date span {
+    display: inline-block;
+    color: #638CFF;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #2B344A;
+    padding: 10px 14px;
+    border-radius: 5px;
+}
+
+.experience-info h3 {
+    color: #F5F6FA;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.experience-info h4 {
+    color: #638CFF;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.experience-location {
+    color: #AAB1BE;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.experience-description {
+    color: #AAB1BE;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.experience-info h5 {
+    color: #F5F6FA;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.experience-info ul {
+    padding-left: 20px;
+}
+
+.experience-info li {
+    color: #AAB1BE;
+    font-size: 14px;
+    line-height: 2;
+}
+
+@media (max-width: 768px) {
+
+    .experience {
+        padding: 70px 6%;
+    }
+
+    .experience-heading h2 {
+        font-size: 30px;
+    }
+
+    .experience-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 25px;
+    }
+}

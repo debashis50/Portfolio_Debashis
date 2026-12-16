@@ -1,0 +1,84 @@
+.certifications-section {
+  padding: 80px 10%;
+  background-color: transparent;
+  color: #F5F6FA;
+}
+
+.certifications-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.certifications-title {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.certifications-subtitle {
+  color: #AAB1BE;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.certification-card {
+  background-color: #222630;
+  border: 1px solid #343B4A;
+  border-radius: 12px;
+  padding: 30px;
+  transition: 0.3s;
+}
+
+.certification-card:hover {
+  transform: translateY(-6px);
+  border-color: #638CFF;
+}
+
+.certification-icon {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.certification-card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.certification-card p {
+  color: #AAB1BE;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.certification-year {
+  display: inline-block;
+  color: #35C9A5;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+@media (max-width: 800px) {
+  .certifications-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .certifications-section {
+    padding: 60px 6%;
+  }
+
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certifications-title {
+    font-size: 28px;
+  }
+}
